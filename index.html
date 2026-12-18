@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redimidos | Escríbenos por WhatsApp y platiquemos</title>
+<meta name="description" content="Redimidos: atención directa por WhatsApp. Cuéntanos qué necesitas y recibe una respuesta clara, sin compromiso.">
+<meta name="theme-color" content="#0A0F24">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Redimidos">
+<meta property="og:title" content="Redimidos | Escríbenos por WhatsApp y platiquemos">
+<meta property="og:description" content="Atención directa por WhatsApp. Cuéntanos qué necesitas y recibe una respuesta clara, sin compromiso.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,400;1,600&family=Inter:wght@400;500&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<script>
+  /* Marca JS activo y deja respaldos: si el script principal fallara, nada queda oculto */
+  (function(){var h=document.documentElement;h.className=h.className.replace('no-js','js');
+  setTimeout(function(){h.classList.add('listo')},3200);
+  setTimeout(function(){h.classList.add('todo')},6000);})();
+</script>
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Redimidos","telephone":"+526311268099","description":"Atención directa por WhatsApp. Cuéntanos qué necesitas y recibe una respuesta clara, sin compromiso."}
+</script>
+<noscript><style>#cargador{display:none!important}</style></noscript>
+</head>
+<body>
+
+<!-- Símbolos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gSol" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC86B"/><stop offset=".4" stop-color="#F5A524"/><stop offset="1" stop-color="#FF6B4A"/>
+    </linearGradient>
+  </defs>
+  <symbol id="ico-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g></symbol>
+  <symbol id="ico-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</svg>
+
+<!-- ============ CARGADOR «AMANECER» ============ -->
+<div id="cargador" role="status" aria-label="Cargando Redimidos">
+  <div class="cor cor-t"></div>
+  <div class="cor cor-b"></div>
+  <div class="car-centro">
+    <svg class="car-mono" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><clipPath id="clHor"><rect x="0" y="0" width="120" height="61"/></clipPath></defs>
+      <circle class="car-anillo" cx="60" cy="60" r="54" pathLength="100" fill="none" stroke="url(#gSol)" stroke-width="2.5" stroke-linecap="round"/>
+      <g clip-path="url(#clHor)"><circle class="car-sol" cx="60" cy="60" r="26" fill="url(#gSol)"/></g>
+      <line class="car-hor" x1="22" y1="62" x2="98" y2="62" stroke="#8FB4FF" stroke-width="1.6" stroke-linecap="round"/>
+      <g stroke="url(#gSol)" stroke-linecap="round" class="car-rayas"><line x1="36" y1="68" x2="84" y2="68" stroke-width="3"/><line x1="42" y1="75" x2="78" y2="75" stroke-width="2"/><line x1="49" y1="81" x2="71" y2="81" stroke-width="1.2"/></g>
+    </svg>
+    <p class="car-marca" aria-hidden="true"><span style="--k:0">R</span><span style="--k:1">E</span><span style="--k:2">D</span><span style="--k:3">I</span><span style="--k:4">M</span><span style="--k:5">I</span><span style="--k:6">D</span><span style="--k:7">O</span><span style="--k:8">S</span></p>
+    <p class="car-cont"><span id="carNum">0</span> % · Amaneciendo…</p>
+  </div>
+</div>
+
+<div id="barra" aria-hidden="true"></div>
+<div id="guia" aria-hidden="true"></div>
+<div id="halo" aria-hidden="true"><span>Escribir</span></div>
+
+<div class="app">
+
+<!-- ============ ENCABEZADO ============ -->
+<header class="cab" id="cab">
+  <a class="logo" href="#inicio" aria-label="Redimidos, ir al inicio">
+    <img src="assets/logo.svg" width="40" height="40" alt="">
+    <span>REDIMIDOS</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#nombre">El nombre</a>
+    <a href="#como">Cómo es</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn btn-sol btn-sm cab-cta" data-wa data-wa-text="Hola, quiero más información." href="https://wa.me/526311268099?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n.">Escríbenos</a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu">
+  <nav aria-label="Menú móvil">
+    <a href="#nombre" style="--i:0">El nombre</a>
+    <a href="#como" style="--i:1">Cómo es</a>
+    <a href="#proceso" style="--i:2">Proceso</a>
+    <a href="#preguntas" style="--i:3">Preguntas</a>
+    <a href="#contacto" style="--i:4">Contacto</a>
+  </nav>
+  <a class="btn btn-sol" data-wa data-wa-text="Hola, quiero más información." href="https://wa.me/526311268099?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n." style="--i:5">Escríbenos por WhatsApp</a>
+</div>
+
+<main id="contenido">
+
+<!-- ============ S1 · HERO ============ -->
+<section class="hero" id="inicio" data-tema="noche" aria-labelledby="h1">
+  <div class="hero-fondo" aria-hidden="true">
+    <i class="aurora a1"></i><i class="aurora a2"></i>
+    <canvas id="luci"></canvas>
+    <div class="hero-hor"><i></i></div>
+  </div>
+
+  <div class="hero-sol" aria-hidden="true">
+    <div class="sol-tilt" id="solTilt">
+      <div class="sol-flota">
+        <svg class="sol-texto" viewBox="0 0 400 400" focusable="false">
+          <defs><path id="circT" d="M200,200 m-190,0 a190,190 0 1,1 380,0 a190,190 0 1,1 -380,0"/></defs>
+          <text><textPath href="#circT" textLength="1186" lengthAdjust="spacing">REDIMIDOS · ESCRÍBENOS · AQUÍ ESTAMOS · REDIMIDOS · ESCRÍBENOS · AQUÍ ESTAMOS ·</textPath></text>
+        </svg>
+        <div class="sol3d">
+          <i class="orbe"></i>
+          <div class="anillo r1"><b class="orb" style="--k:0"><i></i></b><b class="orb" style="--k:1"><i></i></b><b class="orb" style="--k:2"><i></i></b><b class="orb" style="--k:3"><i></i></b></div>
+          <div class="anillo r2"><b class="orb" style="--k:0"><i></i></b><b class="orb" style="--k:1"><i></i></b><b class="orb" style="--k:2"><i></i></b><b class="orb" style="--k:3"><i></i></b></div>
+          <div class="anillo r3"><b class="orb" style="--k:0"><i></i></b><b class="orb" style="--k:1"><i></i></b><b class="orb" style="--k:2"><i></i></b><b class="orb" style="--k:3"><i></i></b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-chat" aria-hidden="true">
+    <small>Así de simple</small>
+    <p class="burb out" id="chB1"></p>
+    <p class="burb in" id="chB2"></p>
+    <p class="escr" id="chTy"><i></i><i></i><i></i></p>
+  </div>
+
+  <div class="contenedor hero-txt" id="heroTxt">
+    <p class="chip" data-reveal><i class="punto"></i>Atención directa por WhatsApp</p>
+    <h1 id="h1">
+      <span class="w"><span style="--k:0">Todo</span></span>
+      <span class="w"><span style="--k:1">buen</span></span>
+      <span class="w"><span style="--k:2">cambio</span></span>
+      <span class="w"><span style="--k:3">empieza</span></span>
+      <span class="w"><span style="--k:4">con</span></span>
+      <span class="w"><span style="--k:5">un</span></span>
+      <span class="w"><span style="--k:6"><em>mensaje.</em></span></span>
+    </h1>
+    <p class="lead" data-reveal style="--i:3">Somos Redimidos. Cuéntanos qué necesitas por WhatsApp y platicamos directo, con claridad y sin vueltas.</p>
+    <div class="ctas" data-reveal style="--i:4">
+      <a class="btn btn-sol btn-lg mag" data-wa data-wa-text="Hola, quiero más información." href="https://wa.me/526311268099?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n."><svg width="20" height="20" aria-hidden="true"><use href="#ico-wa"/></svg>Quiero escribirles ahora</a>
+      <a class="btn btn-fan btn-lg" href="#nombre">Conocer Redimidos <span aria-hidden="true">↓</span></a>
+    </div>
+    <ul class="chips-inf" data-reveal style="--i:5">
+      <li>Sin compromiso</li><li>Respuesta personal</li><li>A tu ritmo</li>
+    </ul>
+  </div>
+
+  <div class="scroll-senal" aria-hidden="true"><i></i><span>Desliza</span></div>
+</section>
+
+<!-- ============ S2 · MARQUESINA ============ -->
+<section class="mq" id="mq" data-tema="noche" aria-label="Palabras con luz">
+  <div class="mq-fila f1"><div class="mq-pista">
+    <div class="mq-grupo"><span>REDIMIDOS</span><svg class="mini-sol" aria-hidden="true"><use href="#ico-sol"/></svg><span>RESCATAR</span><svg class="mini-sol" aria-hidden="true"><use href="#ico-sol"/></svg><span>LIBERAR</span><svg class="mini-sol" aria-hidden="true"><use href="#ico-sol"/></svg><span>RENOVAR</span><svg class="mini-sol" aria-hidden="true"><use href="#ico-sol"/></svg><span>EMPEZAR DE NUEVO</span><svg class="mini-sol" aria-hidden="true"><use href="#ico-sol"/></svg></div>
+    <div class="mq-grupo" aria-hidden="true"><span>REDIMIDOS</span><svg class="mini-sol"><use href="#ico-sol"/></svg><span>RESCATAR</span><svg class="mini-sol"><use href="#ico-sol"/></svg><span>LIBERAR</span><svg class="mini-sol"><use href="#ico-sol"/></svg><span>RENOVAR</span><svg class="mini-sol"><use href="#ico-sol"/></svg><span>EMPEZAR DE NUEVO</span><svg class="mini-sol"><use href="#ico-sol"/></svg></div>
+  </div></div>
+  <div class="mq-fila f2"><div class="mq-pista">
+    <div class="mq-grupo"><span>ESCRÍBENOS</span><svg class="mini-sol" aria-hidden="true"><use href="#ico-sol"/></svg><span>PLATIQUEMOS</span><svg class="mini-sol" aria-hidden="true"><use href="#ico-sol"/></svg><span>AQUÍ ESTAMOS</span><svg class="mini-sol" aria-hidden="true"><use href="#ico-sol"/></svg><span>SIN COMPROMISO</span><svg class="mini-sol" aria-hidden="true"><use href="#ico-sol"/></svg></div>
+    <div class="mq-grupo" aria-hidden="true"><span>ESCRÍBENOS</span><svg class="mini-sol"><use href="#ico-sol"/></svg><span>PLATIQUEMOS</span><svg class="mini-sol"><use href="#ico-sol"/></svg><span>AQUÍ ESTAMOS</span><svg class="mini-sol"><use href="#ico-sol"/></svg><span>SIN COMPROMISO</span><svg class="mini-sol"><use href="#ico-sol"/></svg></div>
+  </div></div>
+</section>
+
+<!-- ============ S3 · EL NOMBRE (fijada) ============ -->
+<section class="nombre" id="nombre" data-tema="noche" aria-labelledby="h-nombre">
+  <div class="nom-pin">
+    <div class="contenedor nom-grid">
+      <div class="nom-txt">
+        <p class="etq" data-reveal>El nombre</p>
+        <h2 id="h-nombre" data-reveal style="--i:1">Una palabra que <em>lo dice todo</em>.</h2>
+        <p class="dic" data-reveal style="--i:2"><b>re·di·mir</b> <i>(verbo)</i>: rescatar, liberar o dar una nueva oportunidad.</p>
+        <div class="caps" id="caps">
+          <article class="cap on"><span class="cap-n">01</span><h3>Rescatar</h3><p>Recuperar lo que valía la pena conservar.</p></article>
+          <article class="cap"><span class="cap-n">02</span><h3>Liberar</h3><p>Soltar lo que pesa y ya no tiene por qué quedarse.</p></article>
+          <article class="cap"><span class="cap-n">03</span><h3>Volver a empezar</h3><p>Dar el primer paso con otra luz, otra energía y otro ánimo.</p></article>
+        </div>
+        <a class="btn btn-fan nom-cta" data-wa data-wa-text="Hola, quiero empezar de nuevo y me gustaría platicar con ustedes." href="https://wa.me/526311268099?text=Hola%2C%20quiero%20empezar%20de%20nuevo%20y%20me%20gustar%C3%ADa%20platicar%20con%20ustedes.">Quiero empezar de nuevo, escríbeme</a>
+      </div>
+      <div class="nom-disco" id="disco" aria-hidden="true">
+        <svg viewBox="0 0 200 200" focusable="false">
+          <defs>
+            <radialGradient id="rgDisc" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFC86B" stop-opacity=".9"/><stop offset=".6" stop-color="#F5A524" stop-opacity=".25"/><stop offset="1" stop-color="#F5A524" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="100" cy="100" r="62" fill="url(#rgDisc)" class="disc-nucleo"/>
+          <g class="disc-rot">
+            <circle cx="100" cy="100" r="70" fill="none" stroke="rgba(244,241,232,.25)" stroke-width="1" stroke-dasharray="2 5"/>
+            <circle cx="100" cy="100" r="50" fill="none" stroke="rgba(143,180,255,.4)" stroke-width="1"/>
+            <circle cx="100" cy="30" r="3.5" fill="#FFC86B"/>
+          </g>
+          <circle cx="100" cy="100" r="90" fill="none" stroke="rgba(244,241,232,.14)" stroke-width="1.5"/>
+          <circle class="disc-prog" cx="100" cy="100" r="90" fill="none" stroke="url(#gSol)" stroke-width="3" stroke-linecap="round" pathLength="100" transform="rotate(-90 100 100)"/>
+        </svg>
+        <span class="disc-num" id="discNum">01</span>
+        <div class="nom-dots"><i class="on"></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 · MANIFIESTO ============ -->
+<section class="manif" id="manifiesto" data-tema="noche" aria-labelledby="h-manif">
+  <div class="sol-g" aria-hidden="true"></div>
+  <div class="contenedor manif-in">
+    <h2 class="sr-only" id="h-manif">Nuestra forma de atender</h2>
+    <p class="manif-p" id="manifP">Creemos que un buen servicio empieza <strong>escuchando</strong>. Por eso cada mensaje se lee completo, se entiende y se responde con <strong>respeto</strong>, <strong>claridad</strong> y ganas de <strong>ayudar</strong>.</p>
+    <div data-reveal><a class="btn btn-sol btn-lg" data-wa data-wa-text="Hola, estoy listo para platicar con ustedes." href="https://wa.me/526311268099?text=Hola%2C%20estoy%20listo%20para%20platicar%20con%20ustedes.">Estoy listo, quiero platicar</a></div>
+  </div>
+</section>
+
+<!-- ============ S5 · BENTO ============ -->
+<section class="como" id="como" data-tema="noche" aria-labelledby="h-como">
+  <div class="contenedor">
+    <p class="etq" data-reveal>Cómo es escribirnos</p>
+    <h2 id="h-como" data-reveal style="--i:1">Hablar con nosotros se siente <em>así</em>.</h2>
+    <div class="bento" data-diag>
+      <div class="tarj-w a" data-reveal><article class="tarj">
+        <svg class="ico ico-a" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="bu" x="6" y="8" width="34" height="14" rx="7" fill="#FFC86B"/><rect class="bu" x="24" y="26" width="34" height="14" rx="7" fill="#8FB4FF"/><rect class="bu" x="6" y="44" width="26" height="12" rx="6" fill="#FF6B4A"/></svg>
+        <h3>Trato directo</h3>
+        <p>Hablas con nosotros, sin laberintos ni menús infinitos. Tu mensaje llega a quien puede ayudarte.</p>
+      </article></div>
+      <div class="tarj-w b" data-reveal><article class="tarj">
+        <svg class="ico ico-b" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="26" fill="none" stroke="rgba(244,241,232,.3)" stroke-width="2"/><path class="chk" d="M19 33l9 9 17-20" fill="none" stroke="#FFC86B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/></svg>
+        <h3>Preguntar no cuesta</h3>
+        <p>Escribirnos no te compromete a nada. Platicamos, aclaramos tus dudas y tú decides.</p>
+      </article></div>
+      <div class="tarj-w c" data-reveal><article class="tarj">
+        <svg class="ico ico-c" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="ba" x="8" y="12" width="48" height="8" rx="4" fill="#8FB4FF"/><rect class="ba" x="8" y="28" width="36" height="8" rx="4" fill="#FFC86B"/><rect class="ba" x="8" y="44" width="42" height="8" rx="4" fill="#FF6B4A"/></svg>
+        <h3>Respuestas claras</h3>
+        <p>Qué sí, qué no y cuál es el siguiente paso. Sin letras chiquitas.</p>
+      </article></div>
+      <div class="tarj-w d" data-reveal><article class="tarj">
+        <svg class="ico ico-d" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="26" fill="none" stroke="rgba(244,241,232,.3)" stroke-width="2"/><g stroke="#8FB4FF" stroke-width="2" stroke-linecap="round"><path d="M32 9v5M32 50v5M9 32h5M50 32h5"/></g><line class="mano" x1="32" y1="32" x2="32" y2="17" stroke="#FFC86B" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="32" r="3" fill="#FFC86B"/></svg>
+        <h3>A tu ritmo</h3>
+        <p>Escríbenos cuando te acomode y retomamos la charla donde la dejaste.</p>
+      </article></div>
+      <div class="tarj-w e" data-reveal><article class="tarj tarj-cta">
+        <h3>¿Listo para platicar?</h3>
+        <p>Un mensaje basta para empezar.</p>
+        <a class="btn btn-indigo-claro" data-wa data-wa-text="Hola, quiero platicar con ustedes." href="https://wa.me/526311268099?text=Hola%2C%20quiero%20platicar%20con%20ustedes.">Quiero platicar ahora</a>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 · ¿CON QUÉ PODEMOS AYUDARTE? ============ -->
+<section class="ayuda" id="ayuda" data-tema="claro" aria-labelledby="h-ayuda">
+  <div class="contenedor">
+    <p class="etq" data-reveal>Elige un punto de partida</p>
+    <h2 id="h-ayuda" data-reveal style="--i:1">¿Con qué podemos <em>ayudarte</em> hoy?</h2>
+    <p class="sub" data-reveal style="--i:2">Elige lo que mejor describa tu mensaje y lo dejamos listo en WhatsApp.</p>
+    <div class="losas" data-diag>
+      <div data-reveal><button type="button" class="losa" data-intent="info"><span class="losa-n">01</span><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 14v8M16 10v.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><strong>Quiero información</strong><span class="losa-m">Cuéntame cómo funciona todo.</span><i class="flecha" aria-hidden="true">→</i></button></div>
+      <div data-reveal><button type="button" class="losa" data-intent="cotizacion"><span class="losa-n">02</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h12l6 6v18H8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 16h10M12 21h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><strong>Quiero una cotización</strong><span class="losa-m">Necesito saber costos.</span><i class="flecha" aria-hidden="true">→</i></button></div>
+      <div data-reveal><button type="button" class="losa" data-intent="duda"><span class="losa-n">03</span><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12.5 13a3.5 3.5 0 1 1 5 3.2c-1 .6-1.5 1.2-1.5 2.3M16 22.5v.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><strong>Tengo una duda</strong><span class="losa-m">Quiero preguntarte algo.</span><i class="flecha" aria-hidden="true">→</i></button></div>
+      <div data-reveal><button type="button" class="losa" data-intent="agendar"><span class="losa-n">04</span><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 13h22M11 4v5M21 4v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><strong>Quiero agendar</strong><span class="losa-m">Busco un día y una hora.</span><i class="flecha" aria-hidden="true">→</i></button></div>
+      <div data-reveal><button type="button" class="losa" data-intent="seguimiento"><span class="losa-n">05</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26 12a10 10 0 0 0-18-3M6 20a10 10 0 0 0 18 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 4v6h6M24 28v-6h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Quiero dar seguimiento</strong><span class="losa-m">Ya les escribí antes.</span><i class="flecha" aria-hidden="true">→</i></button></div>
+      <div data-reveal><button type="button" class="losa" data-intent="otra"><span class="losa-n">06</span><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="2.4" fill="currentColor"/><circle cx="16" cy="16" r="2.4" fill="currentColor"/><circle cx="24" cy="16" r="2.4" fill="currentColor"/></svg><strong>Es otra cosa</strong><span class="losa-m">Te lo explico por mensaje.</span><i class="flecha" aria-hidden="true">→</i></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 · PROCESO ============ -->
+<section class="proceso" id="proceso" data-tema="claro" aria-labelledby="h-proc">
+  <div class="proc-pin">
+    <div class="contenedor proc-cab">
+      <p class="etq" data-reveal>Del primer mensaje a tu respuesta</p>
+      <h2 id="h-proc" data-reveal style="--i:1">Cuatro pasos y <em>ya estamos platicando</em>.</h2>
+    </div>
+    <div class="proc-vista" id="procVista">
+      <div class="track-wrap" id="trackWrap">
+        <i class="lin" aria-hidden="true"><b></b></i>
+        <ol class="track" id="track">
+          <li class="paso" data-reveal><span class="paso-n" aria-hidden="true">01</span><h3>Escríbenos</h3><p>Un mensaje de WhatsApp es suficiente para empezar.</p></li>
+          <li class="paso" data-reveal><span class="paso-n" aria-hidden="true">02</span><h3>Cuéntanos</h3><p>Platícanos qué necesitas, con tus propias palabras.</p></li>
+          <li class="paso" data-reveal><span class="paso-n" aria-hidden="true">03</span><h3>Te respondemos</h3><p>Revisamos tu caso y te contestamos con claridad.</p></li>
+          <li class="paso" data-reveal><span class="paso-n" aria-hidden="true">04</span><h3>Tú decides</h3><p>Sin presión: avanzas cuando te sientas listo.</p></li>
+        </ol>
+      </div>
+    </div>
+    <svg class="proc-arco" viewBox="0 0 1000 130" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path id="arcoBase" d="M10,120 Q500,-90 990,120" fill="none" stroke="rgba(27,43,107,.15)" stroke-width="2"/>
+      <path id="arcoFill" d="M10,120 Q500,-90 990,120" fill="none" stroke="url(#gSol)" stroke-width="3" stroke-linecap="round" pathLength="100"/>
+    </svg>
+    <div class="proc-punto" id="arcoDot" aria-hidden="true"></div>
+    <div class="contenedor proc-cta" data-reveal>
+      <a class="btn btn-indigo btn-lg" data-wa data-wa-text="Hola, estoy listo y quiero empezar." href="https://wa.me/526311268099?text=Hola%2C%20estoy%20listo%20y%20quiero%20empezar.">Estoy listo, empecemos</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S8 · PREGUNTAS ============ -->
+<section class="preguntas" id="preguntas" data-tema="claro" aria-labelledby="h-preg">
+  <div class="contenedor preg-grid">
+    <div class="preg-izq">
+      <p class="etq" data-reveal>Antes de escribir</p>
+      <h2 id="h-preg" data-reveal style="--i:1">Lo que quizá <em>te estés preguntando</em>.</h2>
+      <div data-reveal style="--i:2"><a class="btn btn-indigo" data-wa data-wa-text="Hola, tengo una duda y quiero escribirles." href="https://wa.me/526311268099?text=Hola%2C%20tengo%20una%20duda%20y%20quiero%20escribirles.">Aún tengo una duda, quiero escribir</a></div>
+    </div>
+    <div class="faq" data-reveal style="--i:2">
+      <details class="abierto" open><summary><span>¿Cuánto cuesta escribirles?</span><i class="mas" aria-hidden="true"></i></summary><div class="fa-body"><div><p>Nada. Escribirnos no tiene costo ni te compromete a nada.</p></div></div></details>
+      <details><summary><span>¿Qué pongo en mi primer mensaje?</span><i class="mas" aria-hidden="true"></i></summary><div class="fa-body"><div><p>Tu nombre y una frase sobre lo que necesitas bastan. Si prefieres, usa el formulario de esta página y te armamos el mensaje.</p></div></div></details>
+      <details><summary><span>¿Puedo escribir a cualquier hora?</span><i class="mas" aria-hidden="true"></i></summary><div class="fa-body"><div><p>Sí, deja tu mensaje cuando quieras; lo leemos y te respondemos en cuanto nos es posible.</p></div></div></details>
+      <details><summary><span>¿Guardan lo que escribo en el formulario?</span><i class="mas" aria-hidden="true"></i></summary><div class="fa-body"><div><p>No. El formulario solo prepara tu mensaje y lo abre en WhatsApp; tú decides si lo envías.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S9 · CONTACTO ============ -->
+<section class="contacto" id="contacto" data-tema="claro" aria-labelledby="h-cont">
+  <div class="contenedor">
+    <p class="etq" data-reveal>Cabina de mensaje</p>
+    <h2 id="h-cont" data-reveal style="--i:1">Arma tu mensaje y <em>mándalo</em>.</h2>
+    <div class="cont-grid">
+      <form class="form" id="form" novalidate data-reveal style="--i:2">
+        <div class="campo">
+          <label for="f-nombre">Tu nombre</label>
+          <input type="text" id="f-nombre" name="nombre" autocomplete="given-name" required placeholder="¿Cómo te llamas?">
+        </div>
+        <fieldset class="campo">
+          <legend>¿Con qué podemos ayudarte?</legend>
+          <div class="chips-r" id="chipsIntent">
+            <label><input type="radio" name="intent" value="info" checked><span>Quiero información</span></label>
+            <label><input type="radio" name="intent" value="cotizacion"><span>Quiero una cotización</span></label>
+            <label><input type="radio" name="intent" value="duda"><span>Tengo una duda</span></label>
+            <label><input type="radio" name="intent" value="agendar"><span>Quiero agendar</span></label>
+            <label><input type="radio" name="intent" value="seguimiento"><span>Quiero dar seguimiento</span></label>
+            <label><input type="radio" name="intent" value="otra"><span>Es otra cosa</span></label>
+          </div>
+        </fieldset>
+        <div class="campo">
+          <label for="f-detalle">Cuéntanos más <small>(opcional)</small></label>
+          <textarea id="f-detalle" name="detalle" rows="3" placeholder="Escribe aquí lo que quieras contarnos"></textarea>
+        </div>
+        <fieldset class="campo">
+          <legend>¿Para cuándo?</legend>
+          <div class="chips-r">
+            <label><input type="radio" name="cuando" value="hoy"><span>Hoy</span></label>
+            <label><input type="radio" name="cuando" value="semana"><span>Esta semana</span></label>
+            <label><input type="radio" name="cuando" value="sinprisa" checked><span>Sin prisa</span></label>
+          </div>
+        </fieldset>
+        <p class="estado" id="estado" role="status" aria-live="polite"></p>
+        <button class="btn btn-sol btn-lg" type="submit" id="enviar"><svg width="20" height="20" aria-hidden="true"><use href="#ico-wa"/></svg>Enviar mi mensaje por WhatsApp</button>
+        <p class="sin-wa" id="sinWa" hidden>El envío por WhatsApp no está disponible por el momento.</p>
+        <p class="directo">También puedes escribirnos directo: <a href="tel:+526311268099">+52 631 126 8099</a></p>
+      </form>
+
+      <div class="tel-escena" data-reveal style="--i:3" aria-hidden="true">
+        <div class="tel" id="tel">
+          <div class="tel-cab"><img src="assets/logo.svg" width="30" height="30" alt=""><div><b>Redimidos</b><small>en línea</small></div></div>
+          <div class="tel-chat">
+            <p class="burb out" id="burb">Hola, soy … Quiero información.</p>
+            <p class="escr"><i></i><i></i><i></i></p>
+          </div>
+          <div class="tel-inp">Escribe un mensaje</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 · CIERRE MEDIODÍA ============ -->
+<section class="cierre" id="cierre" data-tema="claro" aria-labelledby="cierreH">
+  <div class="sol-c" aria-hidden="true"></div>
+  <div class="contenedor cierre-in">
+    <h2 id="cierreH" data-reveal>Tu siguiente paso cabe en un <em>mensaje</em>.</h2>
+    <div class="cierre-btn-w" data-reveal style="--i:2">
+      <span class="pulso" aria-hidden="true"></span><span class="pulso p2" aria-hidden="true"></span>
+      <a class="btn btn-sol btn-xl" id="cierreBtn" data-wa data-wa-text="Hola, quiero más información." href="https://wa.me/526311268099?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n."><svg width="24" height="24" aria-hidden="true"><use href="#ico-wa"/></svg>Escríbenos hoy por WhatsApp</a>
+    </div>
+    <p class="arriba" data-reveal style="--i:3"><a href="#inicio">Volver arriba ↑</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-in">
+    <a class="logo" href="#inicio" aria-label="Redimidos, volver al inicio"><img src="assets/logo.svg" width="44" height="44" alt=""><span>REDIMIDOS</span></a>
+    <p class="pie-t">Redimidos · Atención por WhatsApp</p>
+    <p><a class="pie-tel" href="tel:+526311268099">+52 631 126 8099</a></p>
+    <nav aria-label="Pie de página" class="pie-nav">
+      <a href="#nombre">El nombre</a><a href="#como">Cómo es</a><a href="#proceso">Proceso</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+    </nav>
+    <p class="copy">© 2026 Redimidos. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+</div><!-- /.app -->
+
+<a class="wa-flota" data-wa data-wa-text="Hola, quiero más información." href="https://wa.me/526311268099?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n." aria-label="Escribir por WhatsApp" rel="noopener">
+  <svg width="30" height="30" aria-hidden="true"><use href="#ico-wa"/></svg>
+  <span class="wa-globo" aria-hidden="true">¿Hablamos?</span>
+</a>
+
+<noscript><p style="position:fixed;bottom:0;left:0;right:0;background:#FFF6E8;color:#121833;padding:.6rem 1rem;text-align:center;z-index:200;font-family:sans-serif">Escríbenos por WhatsApp al <a href="https://wa.me/526311268099">+52 631 126 8099</a>.</p></noscript>
+</body>
+</html>
